@@ -1,0 +1,101 @@
+link_text,url,link_type,text_length,url_length,word_count,is_internal,is_product_link,is_category_link,scraped_date,price,discount_percent,rating,num_reviews,stock_available
+Ethnic Gown,https://example.com/product/0,other,45,33,9,FALSE,FALSE,TRUE,2025-01-01,1572,10,4.5,890,Yes
+Leather Handbag,https://example.com/product/1,category,29,40,2,FALSE,FALSE,TRUE,2025-01-02,2742,21,4.5,3340,No
+Floral Summer Dress,https://example.com/product/2,category,48,35,3,TRUE,FALSE,FALSE,2025-01-03,1658,54,4.7,1232,No
+Men Slim Fit Shirt,https://example.com/product/3,other,8,21,2,FALSE,FALSE,FALSE,2025-01-04,508,22,3.9,4379,Yes
+Sports Running Shoes,https://example.com/product/4,product,27,31,8,FALSE,FALSE,TRUE,2025-01-05,1236,17,2.8,831,No
+Printed Kurti,https://example.com/product/5,product,17,33,9,FALSE,FALSE,TRUE,2025-01-06,488,9,2.6,957,No
+Formal Trousers,https://example.com/product/6,category,16,37,8,FALSE,FALSE,FALSE,2025-01-07,708,39,4.7,2337,Yes
+Men Slim Fit Shirt,https://example.com/product/7,category,12,53,5,TRUE,TRUE,TRUE,2025-01-08,364,0,3.9,2314,No
+Women Casual Top,https://example.com/product/8,product,49,59,2,FALSE,TRUE,TRUE,2025-01-09,1735,28,2.9,151,Yes
+Denim Jeans,https://example.com/product/9,other,15,56,8,FALSE,FALSE,FALSE,2025-01-10,1586,15,4.4,4058,No
+Women Casual Top,https://example.com/product/10,product,46,53,2,FALSE,FALSE,TRUE,2025-01-11,2629,50,3.2,416,No
+Sports Running Shoes,https://example.com/product/11,category,21,48,5,FALSE,FALSE,TRUE,2025-01-12,307,38,3.6,545,No
+Leather Handbag,https://example.com/product/12,other,24,58,2,FALSE,TRUE,TRUE,2025-01-13,730,57,3.1,2465,Yes
+Sports Running Shoes,https://example.com/product/13,other,8,43,8,TRUE,TRUE,FALSE,2025-01-14,1065,51,2.7,4262,No
+Floral Summer Dress,https://example.com/product/14,product,43,45,2,TRUE,TRUE,TRUE,2025-01-15,1477,44,3.5,824,Yes
+Cotton T-Shirt,https://example.com/product/15,other,46,34,9,TRUE,FALSE,FALSE,2025-01-16,2342,46,4,1779,Yes
+Cotton T-Shirt,https://example.com/product/16,category,38,40,2,TRUE,FALSE,TRUE,2025-01-17,2127,49,4,2060,Yes
+Ethnic Gown,https://example.com/product/17,product,37,20,2,FALSE,TRUE,TRUE,2025-01-18,1343,20,3.6,1491,Yes
+Formal Trousers,https://example.com/product/18,category,20,52,4,TRUE,FALSE,TRUE,2025-01-19,1790,45,4.9,3156,No
+Leather Handbag,https://example.com/product/19,product,14,21,7,FALSE,FALSE,TRUE,2025-01-20,833,18,3.4,4570,No
+Ethnic Gown,https://example.com/product/20,category,23,50,2,TRUE,FALSE,FALSE,2025-01-21,1911,45,4.5,4690,Yes
+Ethnic Gown,https://example.com/product/21,other,10,51,3,FALSE,TRUE,TRUE,2025-01-22,998,40,3.9,3956,No
+Formal Trousers,https://example.com/product/22,other,29,32,9,TRUE,TRUE,TRUE,2025-01-23,2501,16,3.2,2682,Yes
+Cotton T-Shirt,https://example.com/product/23,other,15,36,3,TRUE,TRUE,TRUE,2025-01-24,1679,49,2.7,4908,No
+Women Casual Top,https://example.com/product/24,other,12,26,7,TRUE,FALSE,FALSE,2025-01-25,1820,43,3.1,3025,Yes
+Sports Running Shoes,https://example.com/product/25,category,6,32,3,FALSE,TRUE,FALSE,2025-01-26,2044,38,3.7,2912,Yes
+Sports Running Shoes,https://example.com/product/26,other,6,27,6,TRUE,TRUE,FALSE,2025-01-27,769,15,3.2,4724,Yes
+Printed Kurti,https://example.com/product/27,product,27,28,8,FALSE,FALSE,FALSE,2025-01-28,1075,56,3,3535,Yes
+Women Casual Top,https://example.com/product/28,product,34,47,4,FALSE,FALSE,TRUE,2025-01-29,2351,14,3.9,2557,No
+Printed Kurti,https://example.com/product/29,product,11,34,5,FALSE,FALSE,TRUE,2025-01-30,2137,24,3.1,2618,No
+Formal Trousers,https://example.com/product/30,product,36,47,9,TRUE,FALSE,TRUE,2025-01-31,2513,10,2.6,2184,Yes
+Floral Summer Dress,https://example.com/product/31,category,14,43,9,TRUE,TRUE,TRUE,2025-02-01,535,32,4.1,1488,Yes
+Ethnic Gown,https://example.com/product/32,category,14,46,8,TRUE,FALSE,FALSE,2025-02-02,1727,47,2.8,2772,Yes
+Denim Jeans,https://example.com/product/33,other,14,26,3,TRUE,TRUE,FALSE,2025-02-03,593,56,4.2,4328,Yes
+Floral Summer Dress,https://example.com/product/34,other,35,35,7,FALSE,FALSE,FALSE,2025-02-04,2674,59,3.5,2366,Yes
+Sports Running Shoes,https://example.com/product/35,other,28,24,8,FALSE,FALSE,TRUE,2025-02-05,1824,56,2.7,1110,No
+Floral Summer Dress,https://example.com/product/36,other,5,37,6,TRUE,FALSE,TRUE,2025-02-06,1423,58,4.2,3801,No
+Sports Running Shoes,https://example.com/product/37,category,35,28,5,FALSE,TRUE,FALSE,2025-02-07,1469,29,4,645,No
+Ethnic Gown,https://example.com/product/38,product,37,37,3,TRUE,FALSE,FALSE,2025-02-08,452,28,2.8,3733,No
+Ethnic Gown,https://example.com/product/39,product,43,28,5,TRUE,TRUE,TRUE,2025-02-09,2770,46,2.7,636,No
+Formal Trousers,https://example.com/product/40,product,10,43,5,TRUE,FALSE,FALSE,2025-02-10,1433,53,3.4,3230,Yes
+Cotton T-Shirt,https://example.com/product/41,other,22,30,2,FALSE,TRUE,TRUE,2025-02-11,498,16,4.4,3020,Yes
+Sports Running Shoes,https://example.com/product/42,product,33,51,6,TRUE,TRUE,TRUE,2025-02-12,1057,18,3.1,661,No
+Cotton T-Shirt,https://example.com/product/43,product,49,39,3,TRUE,TRUE,FALSE,2025-02-13,1430,45,4.2,2724,Yes
+Men Slim Fit Shirt,https://example.com/product/44,category,34,25,8,TRUE,TRUE,TRUE,2025-02-14,1233,10,3.5,3723,No
+Denim Jeans,https://example.com/product/45,other,38,39,5,TRUE,TRUE,FALSE,2025-02-15,537,27,2.6,911,No
+Floral Summer Dress,https://example.com/product/46,product,20,33,3,TRUE,FALSE,TRUE,2025-02-16,1622,2,2.8,1917,Yes
+Cotton T-Shirt,https://example.com/product/47,product,38,24,3,FALSE,TRUE,FALSE,2025-02-17,1292,1,4.6,4103,Yes
+Men Slim Fit Shirt,https://example.com/product/48,other,9,33,4,FALSE,FALSE,FALSE,2025-02-18,2622,43,3.2,799,No
+Sports Running Shoes,https://example.com/product/49,product,18,31,2,TRUE,FALSE,TRUE,2025-02-19,2218,16,4,1394,Yes
+Denim Jeans,https://example.com/product/50,other,43,43,7,FALSE,TRUE,TRUE,2025-02-20,2347,23,2.7,4290,Yes
+Formal Trousers,https://example.com/product/51,product,47,43,3,TRUE,FALSE,TRUE,2025-02-21,826,1,3,2010,No
+Men Slim Fit Shirt,https://example.com/product/52,other,7,37,2,FALSE,TRUE,TRUE,2025-02-22,1048,27,3.4,4562,Yes
+Women Casual Top,https://example.com/product/53,other,48,35,2,TRUE,FALSE,TRUE,2025-02-23,2991,18,4.3,1957,No
+Men Slim Fit Shirt,https://example.com/product/54,product,44,59,2,TRUE,TRUE,FALSE,2025-02-24,1213,58,3.4,1039,No
+Printed Kurti,https://example.com/product/55,other,8,29,4,TRUE,FALSE,FALSE,2025-02-25,2213,17,4.8,747,No
+Women Casual Top,https://example.com/product/56,category,19,34,3,TRUE,FALSE,FALSE,2025-02-26,2189,45,4.9,3290,Yes
+Cotton T-Shirt,https://example.com/product/57,category,10,54,3,FALSE,FALSE,FALSE,2025-02-27,2012,16,3.5,2189,No
+Leather Handbag,https://example.com/product/58,category,36,58,9,FALSE,TRUE,TRUE,2025-02-28,503,41,4.8,3935,Yes
+Sports Running Shoes,https://example.com/product/59,other,18,24,8,FALSE,FALSE,FALSE,2025-03-01,2517,56,4.9,492,No
+Women Casual Top,https://example.com/product/60,product,5,41,9,TRUE,TRUE,TRUE,2025-03-02,677,18,3.3,1886,Yes
+Printed Kurti,https://example.com/product/61,product,49,57,9,TRUE,TRUE,TRUE,2025-03-03,2350,31,3.8,3113,No
+Women Casual Top,https://example.com/product/62,category,11,24,8,TRUE,FALSE,FALSE,2025-03-04,2052,27,4.6,766,Yes
+Formal Trousers,https://example.com/product/63,product,34,23,5,FALSE,FALSE,TRUE,2025-03-05,1786,37,4.6,1737,Yes
+Floral Summer Dress,https://example.com/product/64,other,17,57,8,FALSE,FALSE,TRUE,2025-03-06,2622,34,3,1831,Yes
+Printed Kurti,https://example.com/product/65,category,9,44,5,TRUE,TRUE,FALSE,2025-03-07,1942,22,4.8,4578,Yes
+Ethnic Gown,https://example.com/product/66,category,29,48,7,FALSE,FALSE,FALSE,2025-03-08,1147,25,3.9,268,No
+Women Casual Top,https://example.com/product/67,product,32,40,9,FALSE,FALSE,TRUE,2025-03-09,1450,23,4.1,1262,Yes
+Printed Kurti,https://example.com/product/68,other,42,39,7,TRUE,TRUE,TRUE,2025-03-10,2719,25,3.5,3452,No
+Denim Jeans,https://example.com/product/69,product,24,29,4,TRUE,TRUE,TRUE,2025-03-11,1534,43,3,1280,Yes
+Denim Jeans,https://example.com/product/70,product,28,38,9,FALSE,FALSE,TRUE,2025-03-12,2704,16,4.5,2458,Yes
+Ethnic Gown,https://example.com/product/71,other,28,35,8,FALSE,FALSE,TRUE,2025-03-13,908,41,4.2,1193,Yes
+Printed Kurti,https://example.com/product/72,category,13,27,2,TRUE,FALSE,TRUE,2025-03-14,1917,20,4.1,3301,No
+Leather Handbag,https://example.com/product/73,other,13,59,4,FALSE,FALSE,TRUE,2025-03-15,1182,3,4.4,1755,No
+Sports Running Shoes,https://example.com/product/74,product,29,55,9,FALSE,TRUE,FALSE,2025-03-16,1055,15,3.7,3498,Yes
+Denim Jeans,https://example.com/product/75,other,49,34,4,TRUE,TRUE,TRUE,2025-03-17,2566,37,4.7,2498,No
+Printed Kurti,https://example.com/product/76,category,17,47,5,FALSE,FALSE,TRUE,2025-03-18,1340,36,2.7,54,No
+Leather Handbag,https://example.com/product/77,product,18,25,3,TRUE,FALSE,FALSE,2025-03-19,2552,1,4.1,1312,Yes
+Denim Jeans,https://example.com/product/78,product,20,22,2,TRUE,TRUE,FALSE,2025-03-20,745,41,3.9,188,Yes
+Denim Jeans,https://example.com/product/79,product,22,31,5,TRUE,TRUE,FALSE,2025-03-21,1765,8,2.7,78,No
+Cotton T-Shirt,https://example.com/product/80,other,18,24,9,TRUE,TRUE,FALSE,2025-03-22,2904,55,4.1,3371,No
+Floral Summer Dress,https://example.com/product/81,other,10,26,6,FALSE,FALSE,FALSE,2025-03-23,917,0,3.9,422,Yes
+Printed Kurti,https://example.com/product/82,other,15,36,2,TRUE,FALSE,TRUE,2025-03-24,2343,11,4.5,3002,No
+Floral Summer Dress,https://example.com/product/83,product,26,46,6,TRUE,FALSE,TRUE,2025-03-25,1146,14,3.1,4872,No
+Leather Handbag,https://example.com/product/84,product,25,36,7,TRUE,FALSE,FALSE,2025-03-26,2583,37,4.8,1343,No
+Ethnic Gown,https://example.com/product/85,category,47,43,3,TRUE,FALSE,TRUE,2025-03-27,738,59,4.5,742,Yes
+Printed Kurti,https://example.com/product/86,other,29,38,8,TRUE,FALSE,FALSE,2025-03-28,2933,36,3.2,3678,Yes
+Formal Trousers,https://example.com/product/87,product,5,49,3,FALSE,TRUE,FALSE,2025-03-29,1861,47,3.9,2114,No
+Floral Summer Dress,https://example.com/product/88,product,13,29,7,TRUE,TRUE,FALSE,2025-03-30,2038,0,3,1517,Yes
+Printed Kurti,https://example.com/product/89,other,43,20,5,FALSE,FALSE,TRUE,2025-03-31,2650,41,2.5,1691,Yes
+Cotton T-Shirt,https://example.com/product/90,other,30,22,6,FALSE,FALSE,FALSE,2025-04-01,1474,2,2.9,2454,No
+Leather Handbag,https://example.com/product/91,other,44,59,7,FALSE,FALSE,FALSE,2025-04-02,1130,58,3.7,4640,No
+Women Casual Top,https://example.com/product/92,category,48,27,9,FALSE,TRUE,FALSE,2025-04-03,1060,35,2.7,1652,Yes
+Leather Handbag,https://example.com/product/93,other,47,30,9,TRUE,FALSE,TRUE,2025-04-04,1373,13,3.3,4955,Yes
+Ethnic Gown,https://example.com/product/94,other,13,31,2,TRUE,TRUE,FALSE,2025-04-05,1727,19,2.9,4344,No
+Men Slim Fit Shirt,https://example.com/product/95,other,16,42,6,TRUE,TRUE,TRUE,2025-04-06,1289,55,4.8,1917,Yes
+Men Slim Fit Shirt,https://example.com/product/96,other,16,27,8,TRUE,FALSE,FALSE,2025-04-07,2062,42,2.6,3045,Yes
+Floral Summer Dress,https://example.com/product/97,product,49,51,8,TRUE,FALSE,TRUE,2025-04-08,437,48,4.7,3554,No
+Floral Summer Dress,https://example.com/product/98,product,11,58,5,TRUE,TRUE,FALSE,2025-04-09,1030,29,5,4163,Yes
+Sports Running Shoes,https://example.com/product/99,other,35,53,9,FALSE,FALSE,FALSE,2025-04-10,2111,19,4.4,4787,No
