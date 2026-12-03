@@ -22,7 +22,7 @@ This project explores an e-commerce link dataset using data analysis and machine
 
 
 ## Project Files
-- `Theory_final.ipynb` – Complete implementation and analysis.
+- `LimeRoad_ML.ipynb` – Complete implementation and analysis.
 - `final_realistic_dataset_v2.csv` – Dataset used for the project.
 
 ## How to Run
